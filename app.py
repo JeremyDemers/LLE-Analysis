@@ -209,6 +209,11 @@ def page_not_found(error):
 
 if __name__ == "__main__":
     logger.info("Starting LLE Analysis on %s:%s", config["host"], config["port"])
+    print(
+        f"LLE Analysis is running at http://{config['host']}:{config['port']} "
+        "(press Ctrl+C to stop)",
+        flush=True,
+    )
     socketio.run(
         app,
         debug=debug_enabled,
