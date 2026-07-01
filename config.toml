@@ -1,0 +1,11 @@
+running = false
+is_bad = false
+big_results = []
+messages = []
+run_status  =  []
+show_frame = false
+show_markup_frame = false
+host = '127.0.0.1'
+port = 5254
+count = 0
+count_path = './excel/count_images/'

@@ -1,0 +1,57 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="d-flex justify-content-center">
+    <div class="card w-75 card-hover mb-5 shadow-sm">
+        <form class="needs-validation config" novalidate style="margin:20px" method="POST" action="/start">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            {% if error %}
+            <div class="alert alert-danger" role="alert">{{ error }}</div>
+            {% endif %}
+
+            <div class="form-row">
+                <div class="col-md-4 mb-3">
+                    <label for="email">Email</label>
+                    <input autofocus style="width: 420px" type="text" class="form-control" id="email" name="email"
+                        placeholder="someone@company.com, else@company.com" required>
+                    <div class="invalid-feedback">
+                        Please enter a valid company email.
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3" hidden>
+                    <label for="plates">Number of Plates</label>
+                    <select class="form-control" id="plates" name="plates" disabled>
+                        <option selected>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="col-md-3 mb-3">
+                    <label for="vials">Number of Vials</label>
+                    <select class="form-control" id="vials" name="vials">
+                        {% for i in range(48,1,-1) %}
+                        <option>{{ i }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div>
+                    <label for="expno">Experiment &amp Page Number</label>
+                    <input type="text" class="form-control" placeholder="123456-1234-Plate1" required id="expno" name="expno">
+                    <div class="invalid-feedback">
+                        Please enter the experiment and page number.
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-outline-primary shadow-sm m-2" type="submit">Submit Form</button>
+        </form>
+    </div>
+</div>
+{% block customjs %}
+
+{% endblock customjs %}
+
+{% endblock %}

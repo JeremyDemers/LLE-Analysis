@@ -1,0 +1,579 @@
+body {
+    margin: 0 !important;
+    padding: 0;
+    font-size: 20px;
+    color: #212529;
+}
+
+p {
+    line-height: 1.5;
+    margin: 30px 0;
+}
+
+p a {
+    text-decoration: underline;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 800;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+a {
+    color: #212529;
+    transition: all 0.2s;
+}
+
+a:focus, a:hover {
+    color: #0085A1;
+}
+
+blockquote {
+    font-style: italic;
+    color: #868e96;
+}
+
+.section-heading {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+.caption {
+    font-size: 14px;
+    font-style: italic;
+    display: block;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+::-moz-selection {
+    color: #fff;
+    background: #0085A1;
+    text-shadow: none;
+}
+
+::selection {
+    color: #fff;
+    background: #0085A1;
+    text-shadow: none;
+}
+
+img::-moz-selection {
+    color: #fff;
+    background: transparent;
+}
+
+img::selection {
+    color: #fff;
+    background: transparent;
+}
+
+img::-moz-selection {
+    color: #fff;
+    background: transparent;
+}
+
+#mainNav {
+    position: absolute;
+    border-bottom: 1px solid #e9ecef;
+    background-color: white;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+#mainNav .navbar-brand {
+    font-weight: 800;
+    color: #343a40;
+}
+
+#mainNav .navbar-toggler {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 13px;
+    text-transform: uppercase;
+    color: #343a40;
+}
+
+#mainNav .navbar-nav > li.nav-item > a {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+@media only screen and (min-width: 992px) {
+    #mainNav {
+        border-bottom: 1px solid transparent;
+        background: transparent;
+    }
+
+    #mainNav .navbar-brand {
+        padding: 10px 20px;
+        color: #fff;
+    }
+
+    #mainNav .navbar-brand:focus, #mainNav .navbar-brand:hover {
+        color: rgba(255, 255, 255, 0.8);
+    }
+
+    #mainNav .navbar-nav > li.nav-item > a {
+        padding: 10px 20px;
+        color: #fff;
+    }
+
+    #mainNav .navbar-nav > li.nav-item > a:focus, #mainNav .navbar-nav > li.nav-item > a:hover {
+        color: rgba(255, 255, 255, 0.8);
+    }
+}
+
+@media only screen and (min-width: 992px) {
+    #mainNav {
+        transition: background-color 0.2s;
+        /* Force Hardware Acceleration in WebKit */
+        transform: translate3d(0, 0, 0);
+        -webkit-backface-visibility: hidden;
+    }
+
+    #mainNav.is-fixed {
+        /* when the user scrolls down, we hide the header right above the viewport */
+        position: fixed;
+        top: -67px;
+        transition: transform 0.2s;
+        border-bottom: 1px solid white;
+        background-color: rgba(255, 255, 255, 0.9);
+    }
+
+    #mainNav.is-fixed .navbar-brand {
+        color: #212529;
+    }
+
+    #mainNav.is-fixed .navbar-brand:focus, #mainNav.is-fixed .navbar-brand:hover {
+        color: #0085A1;
+    }
+
+    #mainNav.is-fixed .navbar-nav > li.nav-item > a {
+        color: #212529;
+    }
+
+    #mainNav.is-fixed .navbar-nav > li.nav-item > a:focus, #mainNav.is-fixed .navbar-nav > li.nav-item > a:hover {
+        color: #0085A1;
+    }
+
+    #mainNav.is-visible {
+        /* if the user changes the scrolling direction, we show the header */
+        transform: translate3d(0, 100%, 0);
+    }
+}
+
+header.masthead {
+    height: 200px;
+    margin-bottom: 40px;
+    background: #868e96 no-repeat scroll center center;
+    position: relative;
+    background-size: cover;
+}
+
+header.masthead .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #212529;
+    opacity: 0.4;
+}
+
+header.masthead .page-heading,
+header.masthead .post-heading,
+header.masthead .site-heading {
+    padding: 0;
+    color: white;
+}
+
+@media only screen and (min-width: 768px) {
+    header.masthead .page-heading,
+    header.masthead .post-heading,
+    header.masthead .site-heading {
+        padding: 85px 0 0 0;
+    }
+}
+
+header.masthead .page-heading,
+header.masthead .site-heading {
+    text-align: center;
+}
+
+header.masthead .page-heading h1,
+header.masthead .site-heading h1 {
+    font-size: 50px;
+    margin-top: 0;
+}
+
+header.masthead .page-heading .subheading,
+header.masthead .site-heading .subheading {
+    height: 75px;
+    margin: 0;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.1;
+    display: block;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+@media only screen and (min-width: 768px) {
+    header.masthead .page-heading h1,
+    header.masthead .site-heading h1 {
+        font-size: 80px;
+    }
+}
+
+header.masthead .post-heading h1 {
+    font-size: 35px;
+}
+
+header.masthead .post-heading .meta,
+header.masthead .post-heading .subheading {
+    line-height: 1.1;
+    display: block;
+}
+
+header.masthead .post-heading .subheading {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 10px 0 30px;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+header.masthead .post-heading .meta {
+    font-size: 20px;
+    font-weight: 300;
+    font-style: italic;
+    font-family: 'Lora', 'Times New Roman', serif;
+}
+
+header.masthead .post-heading .meta a {
+    color: #fff;
+}
+
+@media only screen and (min-width: 768px) {
+    header.masthead .post-heading h1 {
+        font-size: 55px;
+    }
+
+    header.masthead .post-heading .subheading {
+        font-size: 30px;
+    }
+}
+
+
+footer {
+    padding: 40px 0 45px;
+    background-color: #f0f0f0;
+}
+
+footer .list-inline {
+    margin: 0;
+    padding: 0;
+}
+
+footer .copyright {
+    font-size: 12px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.config {
+    margin: 20px !important;
+}
+
+/*div.row {*/
+/*  width:200px !important;*/
+/*}*/
+
+/* 48 Well Microplate Styling */
+#well-container {
+    width: 448px;
+    height: 314px;
+}
+
+#48-well {
+    /*width: 2100px;*/
+    /*height: 1450px;*/
+}
+
+.plate-border {
+    opacity: 0.93;
+    fill: none;
+    fill-opacity: 1;
+    stroke: #2BA1FF;
+    stroke-width: 18;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-miterlimit: 4;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    stroke-opacity: 1;
+}
+
+.wells {
+    opacity: 0.93;
+    fill: none;
+    fill-opacity: 1;
+    stroke: #444444;
+    stroke-width: 9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-miterlimit: 4;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    stroke-opacity: 1;
+}
+
+.plate_numbers {
+    fill: #444444;
+    fill-opacity: 1;
+    stroke: none;
+    stroke-width: 1px;
+    stroke-linecap: butt;
+    stroke-linejoin: miter;
+    stroke-opacity: 1;
+}
+
+/*  Animation for filling wells     */
+.filled {
+    fill: #95E8CD;
+    animation: fillit 2s linear;
+}
+
+@keyframes fillit {
+    from {
+        fill: white;
+    }
+    to {
+        fill: #95E8CD;
+    }
+}
+
+/*  End Animation for filling wells     */
+
+/*  Animation for completed message   */
+.completed {
+    overflow: hidden;
+    position: relative;
+    backface-visibility: hidden;
+    animation: slide-in-bottom 1s cubic-bezier(0.52, 0.16, 0.52, 0.84);
+}
+
+@keyframes slide-in-bottom {
+    0% {
+        overflow: hidden;
+        backface-visibility: hidden;
+        transform: translateY(250px);
+        opacity: 0;
+    }
+    100% {
+        overflow: hidden;
+        backface-visibility: hidden;
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/*  End Animation for completed message   */
+
+.display-none {
+    display: none !important;
+}
+
+.grad-o-p {
+    background-image: linear-gradient(135deg, #EE9AE5 10%, #5961F9 100%);
+}
+
+.apple-trans {
+    top: 14px;
+    -webkit-transform: translateY(-3px);
+    transform: translateY(-3px);
+    -webkit-transition: -webkit-transform .1596s cubic-bezier(0.52, 0.16, 0.52, 0.84) .1008s;
+    transition: -webkit-transform .1596s cubic-bezier(0.52, 0.16, 0.52, 0.84) .1008s;
+    transition: transform .1596s cubic-bezier(0.52, 0.16, 0.52, 0.84) .1008s;
+    transition-property: transform, -webkit-transform;
+    transition-duration: 0.1596s, 0.1596s;
+    transition-timing-function: cubic-bezier(0.52, 0.16, 0.52, 0.84), cubic-bezier(0.52, 0.16, 0.52, 0.84);
+    transition-delay: 0.1008s, 0.1008s;
+}
+
+/*  Start styling for loader               */
+.loader {
+    position: absolute;
+    top: calc(50% - 32px);
+    left: calc(45% - 32px);
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    perspective: 800px;
+}
+
+.loading {
+    position: absolute;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    font-size: 2em;
+    text-align: center;
+    top: calc(30%);
+    left: calc(10%);
+}
+
+.inner {
+    position: absolute;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.inner.one {
+    left: -40px;
+    top: -60px;
+    animation: rotate-one 1s linear infinite;
+    border-bottom: 3px solid #6fceb9;
+}
+
+.inner.two {
+    right: 40px;
+    top: -60px;
+    animation: rotate-two 1s linear infinite;
+    border-right: 3px solid #EE9AE5;
+}
+
+.inner.three {
+    right: 40px;
+    bottom: 40px;
+    animation: rotate-three 1s linear infinite;
+    border-top: 3px solid #5961F9;
+}
+
+@keyframes rotate-one {
+    0% {
+        transform: rotateX(35deg) rotateY(-45deg) rotateZ(0deg);
+    }
+    100% {
+        transform: rotateX(35deg) rotateY(-45deg) rotateZ(360deg);
+    }
+}
+
+@keyframes rotate-two {
+    0% {
+        transform: rotateX(50deg) rotateY(10deg) rotateZ(0deg);
+    }
+    100% {
+        transform: rotateX(50deg) rotateY(10deg) rotateZ(360deg);
+    }
+}
+
+@keyframes rotate-three {
+    0% {
+        transform: rotateX(35deg) rotateY(55deg) rotateZ(0deg);
+    }
+    100% {
+        transform: rotateX(35deg) rotateY(55deg) rotateZ(360deg);
+    }
+}
+
+/*   End styling for loader               */
+
+/*  Begin style for round progress meter  */
+.meter {
+    margin-top: 10%;
+    width: 314px;
+    height: 314px;
+    position: relative;
+    text-align: center;
+    display: inline-block;
+}
+
+.card-hover:hover {
+    box-shadow: 0 .5rem .75rem rgba(0,0,0,.15)!important;
+    transition: all 0.6s ease-in-out;
+}
+
+.meter :first-child {
+    margin-bottom: 20px;
+}
+
+.progress-meter,
+.progress-value {
+    fill: none;
+}
+
+.progress-meter {
+    stroke: #e6e6e6;
+}
+
+.progress-value {
+    stroke: #2ba1ff;
+    stroke-linecap: round;
+    transition: all 0.8s ease-in;
+}
+
+.number {
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    top: 10px;
+    right: 0;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.percent {
+    position: absolute;
+    top: 0;
+    left: 17%;
+    width: 200px;
+    height: 200px;
+    line-height: 200px;
+    border-radius: 50%;
+    z-index: 1000;
+}
+
+.read-out {
+    position: relative;
+    top:18px;
+}
+
+.percent .number {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.percent .number h2 {
+    background-color: #565656;
+  color: transparent;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 45px;
+    text-shadow: 1px 2px 3px rgba(255,255,255,0.5);
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    background-clip: text;
+    transition: 0.5s;
+}
+/*  End style for round progress meter  */

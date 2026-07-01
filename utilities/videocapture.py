@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+# Author Jeremy Demers
+
+
+import cv2
+import time
+from datetime import datetime
+
+# Get today's date
+today: datetime = datetime.now()
+formatted_date = today.strftime("%Y%m%d")
+
+seconds = time.time()
+cap = cv2.VideoCapture(0)
+
+# Automatically grab width and height from video feed
+# (returns float which we need to convert to integer for later on!)
+fr_count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))  # 640
+height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))  # 480
+fourcc = cv2.VideoWriter_fourcc(*'XVID')
+
+# macOS AND LINUX: *'XVID' (macOS users may want to try VIDX as well just in case) WINDOWS *'VIDX'
+writer = cv2.VideoWriter(f'./vial_capture_{formatted_date}{seconds}.mp4', fourcc, 30, (width, height))
+
+#  This loop keeps recording until you hit Q or escape the window
+#  You may want to instead use some sort of timer, like from time import sleep and then just record for 5 seconds.
+
+while True:
+    # Capture frame-by-frame
+    ret, frame = cap.read()
+
+    # Write the video
+    writer.write(frame)
+
+    # Display the resulting frame
+    cv2.imshow('frame', frame)
+
+    # This command quits using the "q" button.
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+cap.release()
+writer.release()
+cv2.destroyAllWindows()

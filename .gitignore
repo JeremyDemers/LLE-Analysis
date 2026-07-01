@@ -1,0 +1,95 @@
+# Secrets and local configuration
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+build/
+dist/
+
+# Test, type-checker, and coverage output
+.cache/
+.coverage
+.coverage.*
+.hypothesis/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and local notes
+*.log
+logs/*
+!logs/.gitkeep
+.notes
+
+# Runtime data and generated reports
+database/*.db
+excel/bbox_images/*
+!excel/bbox_images/__init__.py
+excel/count_images/*
+!excel/count_images/__init__.py
+excel/full_images/*
+!excel/full_images/__init__.py
+excel/temp_images/*
+!excel/temp_images/__init__.py
+excel/*_LLE.xlsx
+excel/*.zip
+static/client/xlsx/*
+!static/client/xlsx/.gitkeep
+
+# Captures, inference inputs, and generated media
+inference/
+runs/
+match/*
+!match/vial_no_stirrer_*.jpg
+*.mp4
+*.mov
+*.avi
+
+# Trained models are distributed separately (see README)
+weights/*.pt
+*.weights
+*.onnx
+*.engine
+*.tflite
+*.h5
+
+# Archives and local documents
+*.zip
+*.tar
+*.gz
+*.pdf
+*.docx
+
+# Training output
+results*.csv
+wandb/
+
+# Keep only the vendored browser files used by templates/layout.html
+static/vendor/bootstrap/css/*
+!static/vendor/bootstrap/css/bootstrap.min.css
+static/vendor/bootstrap/js/*
+!static/vendor/bootstrap/js/bootstrap.min.js
+!static/vendor/bootstrap/js/jquery-3.4.1.slim.min.js
+!static/vendor/bootstrap/js/popper.min.js
+static/vendor/fontawesome/css/*
+!static/vendor/fontawesome/css/all.min.css
+static/vendor/fontawesome/js/
+static/vendor/fontawesome/sprites/
+static/vendor/fontawesome/svgs/
+static/vendor/socketio/*.map
